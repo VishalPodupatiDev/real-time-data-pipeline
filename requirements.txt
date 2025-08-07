@@ -1,0 +1,49 @@
+# Python Dependencies for Real-time Data Pipeline
+# Core dependencies for the pipeline components
+
+# Kafka
+kafka-python==2.0.2
+
+# Redis
+redis==5.0.1
+
+# PySpark and Spark dependencies
+pyspark==3.5.0
+pyspark[sql]==3.5.0
+pyspark[streaming]==3.5.0
+
+# PostgreSQL
+psycopg2-binary==2.9.9
+
+# Data processing and utilities
+pandas==2.1.4
+numpy==1.24.3
+
+# Logging and monitoring
+structlog==23.2.0
+
+# JSON handling
+ujson==5.8.0
+
+# Date and time utilities
+python-dateutil==2.8.2
+
+# Configuration management
+python-dotenv==1.0.0
+
+# HTTP requests (for potential API calls)
+requests==2.31.0
+
+# Testing dependencies
+pytest==7.4.3
+pytest-asyncio==0.21.1
+
+# Development tools
+black==23.11.0
+flake8==6.1.0
+mypy==1.7.1
+
+# Dashboard dependencies
+streamlit==1.28.2
+plotly==5.17.0
+altair==5.2.0 
